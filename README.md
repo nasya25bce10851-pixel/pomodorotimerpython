@@ -43,3 +43,30 @@ It does not save your chosen time intervals or cycle count between runs.
 It does not log the history of your completed Pomodoro sessions.
 All data is ephemeral and cleared when the program terminates.
 
+TESTING
+
+Since this is a command-line utility, testing involves manual verification of the timer's behavior and input handling.
+
+1. Functionality Check
+
+Use very short intervals (e.g., 0.1 minutes for 6 seconds) to quickly verify the flow.
+Setup for Test: Run the script and input:
+Work: 0.1 (or 1, if you want a full minute)
+Short Break: 0.1
+Long Break: 0.1
+Cycles: 2
+Verify Flow: Ensure the timer transitions correctly through:
+Work 1 -> Check for Pause/Stop -> Short Break 1 -> Check for Pause/Stop -> Work 2 -> Check for Pause/Stop -> Long Break -> Repeat Prompt.
+Verify Stop: When prompted Press 'p' to pause, 's' to stop..., enter s and confirm the script exits immediately.
+Verify Pause: When prompted, enter p, confirm the message Timer paused. Press 'Enter' to resume., press Enter, and confirm the script continues the flow.
+
+
+2. Input Validation Check
+
+Verify that the input validation works as expected in the get_valid_input function.
+When prompted for any time interval or cycles, enter:
+Zero (0): Should prompt Invalid input. Please enter a positive integer.
+Negative Number (-5): Should prompt Invalid input. Please enter a positive integer.
+Text/Non-Integer (abc): Should prompt Invalid input. Please enter a positive integer.
+After invalid input, enter a valid positive integer and confirm the program proceeds.
+
