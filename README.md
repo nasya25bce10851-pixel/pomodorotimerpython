@@ -23,20 +23,20 @@ If your script is named pomodoro_timer.py, save it to your desired location.
 Ensure Python is Installed:
 Verify your Python installation by running:
 
-USAGE:
+USAGE
 
 To start the timer, run the script directly from your terminal.
 The program will immediately prompt you to set the parameters for your session.
 
 
-PAUSE AND STOP CONTROLS:
+PAUSE AND STOP CONTROLS
 
 The handle_pause_stop function is triggered between each session (i.e., after a work session ends and before a break starts).
 p (Pause): Pauses the program's execution until you press Enter to resume.
 s (Stop): Immediately terminates the entire Pomodoro session.
 Enter (Continue): Proceeds directly to the next phase (Work or Break).
 
-PERSISTENCE:
+PERSISTENCE
 
 The current version of the timer does not include any persistence features.
 It does not save your chosen time intervals or cycle count between runs.
